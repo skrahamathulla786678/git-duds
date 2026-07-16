@@ -1,0 +1,6 @@
+package nineteen;
+class One{
+public static void main(String []args){
+System.out.println("himy name is Rahim");
+}
+}
